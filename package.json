@@ -1,0 +1,15 @@
+{
+  "name": "tizen-youtube-adfree",
+  "version": "1.0.0",
+  "description": "Clean-room TizenBrew site-mod that makes the YouTube TV (leanback) app ad-free, with an on-screen status overlay toggled by the GREEN remote button.",
+  "packageType": "mods",
+  "appName": "YouTube Ad-Free",
+  "websiteURL": "https://www.youtube.com/tv",
+  "main": "userScript.js",
+  "evaluateScriptOnDocumentStart": true,
+  "keys": [
+    "ColorF1Green"
+  ],
+  "author": "Boredphilosopher96",
+  "license": "MIT"
+}
